@@ -99,9 +99,9 @@
       <div class="col-md-6">
         <div class="contact-info">
           <h5 class="mb-4">Get in Touch</h5>
-          <p><i class="fas fa-map-marker-alt"></i> Dillibazaar, KTM, Nepal</p>
-          <p><i class="fas fa-phone"></i> +977 000000000</p>
-          <p><i class="fas fa-envelope"></i> rohitrkj@gmail.com</p>
+          <p><i class="fas fa-map-marker-alt"></i> Chandragiri satugal, KTM, Nepal</p>
+          <p><i class="fas fa-phone"></i> +977 9762234321</p>
+          <p><i class="fas fa-envelope"></i>Priya@gmail.com / bikash@gmail.com</p>
           <p class="mt-4">You can also reach us through our social media channels:</p>
           <div>
             <a href="#" class="text-decoration-none me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
